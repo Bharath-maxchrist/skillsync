@@ -1,0 +1,2 @@
+# Only needed when USE_FIREBASE=true:   pip install -r requirements-firebase.txt
+firebase-admin

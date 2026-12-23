@@ -1,0 +1,15 @@
+# secrets - never commit these
+backend/.env
+backend/serviceAccountKey.json
+*serviceAccount*.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local demo database
+backend/data/
+
+.DS_Store

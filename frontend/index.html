@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SkillSync | Peer Matching &amp; Project Board</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ LOGIN ============ -->
+<div id="loginView" class="login">
+  <div class="brand">Skill<span>Sync</span></div>
+  <h2>Welcome to SkillSync</h2>
+  <p class="muted">Skill-based peer matching, study groups, and project collaboration.</p>
+  <div id="serverMode" class="badge" style="display:inline-block"></div>
+
+  <!-- demo mode -->
+  <div id="demoLogin" class="hidden">
+    <div class="field" style="margin-top:12px"><label>Demo role</label>
+      <select id="loginRole">
+        <option value="student">Student</option><option value="teacher">Teacher</option><option value="admin">Admin</option>
+      </select></div>
+    <div class="field" style="margin-top:12px"><label>Username</label><input id="loginUser" value="student1"></div>
+    <div class="field" style="margin-top:12px"><label>Password</label><input id="loginPass" type="password" value="demo123"></div>
+    <button style="width:100%;margin-top:16px" onclick="A.demoLogin()">Sign in to demo</button>
+    <p class="muted" style="font-size:12px;margin-top:14px">Demo accounts: student1&ndash;student5 / teacher1 / admin &mdash; password <b>demo123</b></p>
+  </div>
+
+  <!-- Firebase mode -->
+  <div id="fbLogin" class="hidden">
+    <div class="login-tabs">
+      <button id="tabIn" onclick="A.fbTab('in')">Sign in</button>
+      <button id="tabUp" class="secondary" onclick="A.fbTab('up')">Create account</button>
+    </div>
+    <div id="fbSignupFields" class="hidden">
+      <div class="field"><label>Full name</label><input id="fbName" placeholder="Your name"></div>
+      <div class="form" style="margin-top:12px">
+        <div class="field"><label>USN / Student ID</label><input id="fbUsn"></div>
+        <div class="field"><label>Department</label><input id="fbDept" value="CSE"></div>
+        <div class="field"><label>Semester</label><input id="fbSem" value="5"></div>
+        <div class="field"><label>Section</label><input id="fbSection" value="A"></div>
+      </div>
+    </div>
+    <div class="field" style="margin-top:12px"><label>E-mail</label><input id="fbEmail" type="email" placeholder="you@college.edu"></div>
+    <div class="field" style="margin-top:12px"><label>Password</label><input id="fbPass" type="password" placeholder="At least 6 characters" onkeydown="if(event.key==='Enter')A.fbSubmit()"></div>
+    <button id="fbGo" style="width:100%;margin-top:16px" onclick="A.fbSubmit()">Sign in</button>
+    <p class="muted" style="font-size:13px;margin-top:12px"><a href="#" onclick="A.fbReset();return false">Forgot password?</a></p>
+  </div>
+</div>
+
+<!-- ============ APP ============ -->
+<div id="app" class="shell hidden">
+  <aside class="sidebar">
+    <div class="brand">Skill<span>Sync</span></div>
+    <div id="nav" class="nav"></div>
+    <div style="margin-top:22px"><button class="secondary" onclick="A.logout()" style="width:100%">Log out</button></div>
+  </aside>
+  <main class="main">
+    <div class="top">
+      <div><h1 id="pageTitle">Dashboard</h1><div class="sub" id="pageSub"></div></div>
+      <div class="profile-chip" id="userChip"></div>
+    </div>
+    <div id="content"></div>
+  </main>
+</div>
+
+<div id="toast" class="toast"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

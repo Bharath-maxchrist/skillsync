@@ -1,0 +1,191 @@
+{
+ "users": {
+  "s2": {
+   "username": "student2",
+   "email": "student2@skillsync.demo",
+   "role": "student",
+   "name": "Diya Sharma",
+   "usn": "4CS002",
+   "dept": "CSE",
+   "semester": "5",
+   "section": "A",
+   "skills": [
+    "HTML",
+    "CSS",
+    "UI Design"
+   ],
+   "learn": [
+    "Python",
+    "Testing"
+   ],
+   "subjects": [
+    "Web",
+    "DBMS"
+   ],
+   "interests": [
+    "Web Development",
+    "UI"
+   ],
+   "roles": [
+    "Designer"
+   ],
+   "availability": [
+    "Evening"
+   ],
+   "level": "Intermediate",
+   "bio": "Enjoys designing clear and friendly interfaces.",
+   "createdAt": "2026-11-30T06:33:14.024837+00:00"
+  },
+  "s3": {
+   "username": "student3",
+   "email": "student3@skillsync.demo",
+   "role": "student",
+   "name": "Rohan Patil",
+   "usn": "4CS003",
+   "dept": "CSE",
+   "semester": "5",
+   "section": "A",
+   "skills": [
+    "Java",
+    "SQL",
+    "Database"
+   ],
+   "learn": [
+    "AI",
+    "UI Design"
+   ],
+   "subjects": [
+    "DBMS",
+    "Java"
+   ],
+   "interests": [
+    "AI",
+    "Web Development"
+   ],
+   "roles": [
+    "Developer"
+   ],
+   "availability": [
+    "Weekend",
+    "Evening"
+   ],
+   "level": "Advanced",
+   "bio": "Backend and database enthusiast.",
+   "createdAt": "2026-11-30T06:33:14.026356+00:00"
+  },
+  "s4": {
+   "username": "student4",
+   "email": "student4@skillsync.demo",
+   "role": "student",
+   "name": "Meera N",
+   "usn": "4CS004",
+   "dept": "CSE",
+   "semester": "5",
+   "section": "A",
+   "skills": [
+    "Testing",
+    "Communication",
+    "Documentation"
+   ],
+   "learn": [
+    "Python",
+    "Java"
+   ],
+   "subjects": [
+    "AI",
+    "TOC"
+   ],
+   "interests": [
+    "AI",
+    "Web Development"
+   ],
+   "roles": [
+    "Tester",
+    "Presenter"
+   ],
+   "availability": [
+    "Evening",
+    "Weekend"
+   ],
+   "level": "Beginner",
+   "bio": "Likes teamwork, testing and documentation.",
+   "createdAt": "2026-11-30T06:33:14.027337+00:00"
+  },
+  "s5": {
+   "username": "student5",
+   "email": "student5@skillsync.demo",
+   "role": "student",
+   "name": "Kabir",
+   "usn": "4CS005",
+   "dept": "CSE",
+   "semester": "5",
+   "section": "A",
+   "skills": [
+    "Python",
+    "Java",
+    "Algorithms"
+   ],
+   "learn": [
+    "Database",
+    "Communication"
+   ],
+   "subjects": [
+    "TOC",
+    "Java"
+   ],
+   "interests": [
+    "AI",
+    "Data Science"
+   ],
+   "roles": [
+    "Developer"
+   ],
+   "availability": [
+    "Weekend"
+   ],
+   "level": "Advanced",
+   "bio": "Algorithms and programming.",
+   "createdAt": "2026-11-30T06:33:14.028194+00:00"
+  },
+  "t1": {
+   "username": "teacher1",
+   "email": "teacher1@skillsync.demo",
+   "role": "teacher",
+   "name": "Dr. Suma G",
+   "dept": "CSE",
+   "createdAt": "2026-11-30T06:33:14.029266+00:00"
+  },
+  "a1": {
+   "username": "admin",
+   "email": "admin@skillsync.demo",
+   "role": "admin",
+   "name": "Administrator",
+   "createdAt": "2026-11-30T06:33:14.030324+00:00"
+  }
+ },
+ "settings": {
+  "main": {
+   "groupSize": 4,
+   "department": "CSE",
+   "semester": "5",
+   "section": "A",
+   "subject": "AI",
+   "minScore": 50,
+   "weights": {
+    "skills": 25,
+    "exchange": 20,
+    "subjects": 15,
+    "interests": 15,
+    "availability": 15,
+    "roles": 10
+   }
+  }
+ },
+ "announcements": {
+  "an1": {
+   "text": "Welcome to SkillSync! Update your profile, add what you want to learn, and explore your matches.",
+   "by": "Admin",
+   "time": "2026-11-30T06:33:14.032895+00:00"
+  }
+ }
+}
